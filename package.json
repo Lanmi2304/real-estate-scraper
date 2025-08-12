@@ -1,0 +1,39 @@
+{
+  "name": "estavia",
+  "version": "0.0.4",
+  "description": "Scraper for Estavia",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "./dist/server",
+    "dev": "bun run --watch src/index.ts",
+    "build": "bun build --compile --minify --target bun --outfile ./dist/server ./src/index.ts",
+    "ci": "biome ci",
+    "check": "biome check --write",
+    "tsc": "bunx tsc --noEmit"
+  },
+  "author": "Hono Media",
+  "license": "ISC",
+  "dependencies": {
+    "@bogeychan/elysia-logger": "^0.1.8",
+    "@elysiajs/cors": "^1.2.0",
+    "@elysiajs/cron": "^1.2.0",
+    "@elysiajs/server-timing": "^1.2.0",
+    "better-auth": "^1.1.15",
+    "cheerio": "^1.0.0",
+    "date-fns": "^4.1.0",
+    "drizzle-orm": "^0.39.1",
+    "drizzle-zod": "^0.7.0",
+    "elysia": "latest",
+    "postgres": "^3.4.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4",
+    "bun-types": "latest",
+    "drizzle-kit": "^0.30.4",
+    "ultracite": "^4.1.18"
+  },
+  "packageManager": "bun@1.2.2",
+  "module": "src/index.js"
+}
